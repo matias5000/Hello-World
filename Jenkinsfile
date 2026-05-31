@@ -7,7 +7,7 @@ pipeline {
         stage('Build') {
             steps {
                 echo 'Iniciando la compilación del código fuente...'
-                sh 'docker build -t mi-app .' (para Docker)
+                sh 'docker build -t mi-app .'
             }
         }
 
